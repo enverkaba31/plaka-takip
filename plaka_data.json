@@ -144,7 +144,13 @@
         "tam_plaka": "39 BC 447",
         "plaka_sonu": "447"
     },
-    "40": null,
+    "40": {
+        "sahibi": "Gökhan Abi",
+        "tarih": "01/12/2026",
+        "tam_plaka": "40 BC 119",
+        "plaka_sonu": "119",
+        "not": "Hyundai Tucson"
+    },
     "41": {
         "sahibi": "Nurullah",
         "tarih": "02/03/2026",
