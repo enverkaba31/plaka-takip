@@ -198,7 +198,13 @@
         "plaka_sonu": "",
         "not": "15 temmuz köprüsü"
     },
-    "52": null,
+    "52": {
+        "sahibi": "Nurullah",
+        "tarih": "01/12/2026",
+        "tam_plaka": "52 BC 773",
+        "plaka_sonu": "773",
+        "not": "Gümüş gri megane. Sultangazi’de görüldü"
+    },
     "53": null,
     "54": {
         "sahibi": "Nurullah",
