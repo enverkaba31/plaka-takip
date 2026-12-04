@@ -1,5 +1,11 @@
 {
-    "01": null,
+    "01": {
+        "sahibi": "Gökhan Abi",
+        "tarih": "04/12/2026",
+        "tam_plaka": "01 BC 937",
+        "plaka_sonu": "937",
+        "not": "Jeep. Cuma günü görüldü."
+    },
     "02": {
         "sahibi": "Kaan",
         "tarih": "26/01/2026",
